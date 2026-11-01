@@ -1,1 +1,1 @@
-You'll need to make a metadata file for your mod to begin modding. The file should be called `_polymod_meta.json`, you can also add `_polymod_icon.png`, but it's not required especially since there's not a proper mod loader.
+Setting up the mod folder (as of right now) is as easy as creating a folder inside a folder labeled "mods" and naming it whatever you want!
